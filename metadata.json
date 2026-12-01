@@ -1,0 +1,5 @@
+{
+  "name": "philono app",
+  "description": "An application that allows users to batch upload screenshots of Instagram Reels and uses Gemini to analyze and extract key engagement metrics like username, likes, comments, shares, reposts, and saves. Results can be exported to CSV.",
+  "requestFramePermissions": []
+}

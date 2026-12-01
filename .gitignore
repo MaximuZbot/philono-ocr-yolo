@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+*.local
+.gradle/
+service_account.json
+google-services.json
+temp_images/
+debug_ocr_data/
+*.pt
+*.onnx
+.DS_Store
+Thumbs.db
